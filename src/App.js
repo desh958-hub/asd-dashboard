@@ -156,7 +156,6 @@ export default function App() {
   const landed  = millUSD/spot   + freight + (millUSD/spot)*duty   + acrs + other;
   const landedH = millUSD/hedge  + freight + (millUSD/hedge)*duty  + acrs + other;
   const gm      = (sell - landed)  / sell;
-  const gmH     = (sell - landedH) / sell;
   const profit  = (sell - landed)  * qty;
   const profitH = (sell - landedH) * qty;
   const fxImpact = profitH - profit;
